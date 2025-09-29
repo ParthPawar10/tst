@@ -1,0 +1,1293 @@
+﻿Data Collection Platform
+Text
+Audio
+Image
+Video
+
+Complete Workflow 
+1. Admin Phase
+Project Setup:
+
+Admin creates new project in projects  collection
+Defines data type, task type, quality requirements
+Sets validation requirements and deadlines
+Uploads raw data files to media_files  collection
+
+Task Generation:
+System automatically creates individual tasks in tasks  collection
+Each task references original data and project parameters
+Tasks start with status "pending"
+System can batch related tasks together
+
+2. Task Assignment Phase
+Automatic Assignment:
+
+System matches tasks to qualified annotators based on:
+User skills and verified languages
+Availability and timezone
+Past performance scores
+
+Data Collection Platform 1
+
+
+
+Workload balancing
+Manual Assignment:
+
+Admin can directly assign specific tasks to specific users
+Tasks move from "pending" to "assigned" status
+Annotators receive notifications
+
+3. Annotation Phase (Detailed by Data Type)
+
+Annotator Tasks by Data Type
+TEXT TASKS - What Annotators Can Do:
+Translation Tasks:
+
+Translate text from source language to target language
+Maintain context, tone, and cultural nuances
+Handle technical terminology appropriately
+Preserve formatting (if required)
+
+Transliteration Tasks:
+Convert text from one script to another (e.g., Hindi Devanagari to Roman)
+Maintain phonetic accuracy
+Follow standardized transliteration schemes
+
+Transcription Tasks:
+Convert handwritten text to digital format
+Maintain original spelling and formatting
+Handle unclear/damaged text with annotations
+
+Text Classification:
+Categorize text by sentiment, topic, intent
+Tag entities (person, place, organization)
+
+Data Collection Platform 2
+
+
+
+Mark offensive/inappropriate content
+Text Annotation:
+
+Identify parts of speech, grammatical structures
+Mark named entities and their relationships
+Sentiment labeling at sentence/paragraph level
+
+AUDIO TASKS - What Annotators Can Do:
+Speech Transcription:
+
+Convert spoken audio to written text
+Identify speaker changes in multi-speaker audio
+Add timestamps for important segments
+Note unclear audio sections with [INAUDIBLE] tags
+
+Audio Translation:
+Transcribe and translate foreign language audio
+Maintain speaker context and emotional tone
+Handle dialects and accents appropriately
+
+Audio Classification:
+Identify language/dialect of the audio
+Classify audio quality (clear, noisy, distorted)
+Identify speaker demographics (age, gender - if relevant)
+Detect emotions in speech
+
+Audio Segmentation:
+Mark speech vs. non-speech segments
+Identify different speakers
+Mark significant pauses, background noise
+Segment by topic or conversation turns
+
+Data Collection Platform 3
+
+
+
+Pronunciation Assessment:
+Rate pronunciation quality for language learning
+Identify mispronounced words
+Mark accent patterns
+
+IMAGE TASKS - What Annotators Can Do:
+Object Detection:
+
+Draw bounding boxes around objects
+Label identified objects with categories
+Handle overlapping or partially visible objects
+
+Image Classification:
+Categorize entire images by content, style, or purpose
+Multi-label classification for complex scenes
+Quality assessment (blurry, well-lit, etc.)
+
+Image Segmentation:
+Pixel-level annotation for precise object boundaries
+Separate foreground from background
+Identify different materials or textures
+
+OCR Verification:
+Verify and correct automated text extraction
+Handle handwritten or stylized text
+Maintain formatting and layout information
+
+Medical Image Annotation (if applicable):
+Mark anatomical structures
+Identify abnormalities or regions of interest
+Measure dimensions or areas
+
+Data Collection Platform 4
+
+
+
+Image Captioning:
+Write descriptive captions for images
+Include relevant context and details
+Handle accessibility requirements
+
+VIDEO TASKS - What Annotators Can Do:
+Video Transcription:
+
+Transcribe all spoken content with timestamps
+Identify speakers in multi-person videos
+Note significant visual actions during speech
+
+Video Translation:
+Translate and transcribe foreign language videos
+Create subtitles with proper timing
+Handle cultural references appropriately
+
+Action Recognition:
+Identify and label human actions/activities
+Mark start and end times for each action
+Handle multiple simultaneous actions
+
+Object Tracking:
+Follow specific objects through video frames
+Maintain consistent labeling across frames
+Handle occlusion and re-appearance
+
+Scene Classification:
+Categorize video scenes by location, activity, mood
+Identify scene transitions
+Mark significant events or moments
+
+Data Collection Platform 5
+
+
+
+Video Annotation:
+Frame-by-frame annotation for detailed analysis
+Mark facial expressions, gestures, interactions
+Identify props, clothing, environmental details
+
+4. Validation Phase
+Validator Tasks:
+
+Review annotator's work alongside original data
+Check accuracy, completeness, consistency
+Provide detailed feedback with specific issues
+Accept, reject, or request revisions
+Score quality on multiple dimensions
+
+Validation Decision Process:
+1. Validator sees split screen: original data + annotation
+2. Reviews against project guidelines and quality standards
+3. Scores different quality dimensions (accuracy, formatting, completeness)
+4. Provides specific feedback comments
+5. Makes final decision: accept/reject/request revision
+
+5. Quality Control Loop
+If Accepted:
+
+Task moves to "completed" status
+Annotator stats updated positively
+Data becomes available for ML training
+
+If Rejected:
+Task returns to assignment pool
+
+Data Collection Platform 6
+
+
+
+Original annotator receives feedback
+May be reassigned to different annotator
+Annotator stats updated with rejection
+
+If Revision Requested:
+Task returns to original annotator with specific feedback
+Annotator makes corrections
+Resubmits for validation
+Process repeats until accepted or finally rejected
+
+6. Analytics & Monitoring
+Real-time Tracking:
+
+Task completion rates
+Quality scores by annotator
+Bottlenecks in the workflow
+Project progress toward deadlines
+
+Performance Analytics:
+Individual annotator performance trends
+Task difficulty analysis
+Quality patterns by data type
+Validator agreement consistency
+
+Dynamic Task Configuration Approach
+Available Annotation Types by Data Type
+
+TEXT Annotations
+text_annotation_options = [
+  "translation",
+
+Data Collection Platform 7
+
+
+
+  "transliteration", 
+  "transcription",
+  "sentiment_analysis",
+  "entity_extraction",
+  "text_classification",
+  "grammar_correction",
+  "summarization",
+  "keyword_extraction",
+  "language_detection"
+]
+
+AUDIO Annotations
+audio_annotation_options = [
+  "speech_transcription",
+  "speaker_identification",
+  "language_detection",
+  "audio_translation",
+  "emotion_recognition",
+  "audio_quality_rating",
+  "noise_level_assessment",
+  "music_transcription",
+  "sound_classification"
+]
+
+IMAGE Annotations
+image_annotation_options = [
+  "object_detection",
+  "image_classification",
+  "image_captioning",
+  "ocr_text_extraction",
+  "facial_recognition",
+  "scene_description",
+  "color_analysis",
+  "quality_assessment",
+  "content_moderation"
+]
+
+VIDEO Annotations
+video_annotation_options = [
+  "video_transcription",
+  "action_recognition",
+  "object_tracking",
+  "scene_segmentation",
+  "subtitle_creation",
+  "video_classification",
+  "face_detection",
+  "motion_analysis",
+
+Data Collection Platform 8
+
+
+
+  "video_summarization"
+]
+
+Project Creation Workflow
+Step 1: Admin selects data type
+Data Type: [TEXT] ✓
+
+Step 2: System shows available annotations for TEXT
+Available Annotations:
+☑️ Translation (English → French)
+☑️ Transliteration (Hindi → Roman)
+☐ Sentiment Analysis
+☐ Entity Extraction  
+☐ Text Classification
+☐ Grammar Correction
+☐ Summarization
+
+Step 3: Admin configures each selected annotation
+// Example configuration
+annotation_config: {
+  "translation": {
+    required: true,
+    instructions: "Translate from English to French, maintain formal tone",
+    source_language: "en",
+    target_language: "fr",
+    validation_criteria: "Accuracy and fluency",
+    quality_weight: 60
+  },
+  "transliteration": {
+    required: true, 
+    instructions: "Convert Hindi Devanagari script to Roman characters",
+    source_script: "devanagari",
+    target_script: "roman",
+    validation_criteria: "Phonetic accuracy",
+    quality_weight: 40
+  }
+}
+
+Updated Annotations Table Structure
+annotations: {
+  // ... other fields
+  
+  // Dynamic annotation data based on project requirements
+  annotation_results: {
+
+Data Collection Platform 9
+
+
+
+    type: Map,
+    of: {
+      result: String/Object, // The actual annotation
+      confidence: Number,
+      time_spent: Number,
+      notes: String
+    }
+  }
+  
+  // Example data:// annotation_results: {//   "translation": {//     result: "Bonjour, comment allez-vous?",//     
+confidence: 95,//     time_spent: 3,//     notes: "Formal greeting used"//   },//   "transliteration": {//     result: "namaste, 
+aap kaise hain?", //     confidence: 90,//     time_spent: 2,//     notes: "Standard transliteration"//   }// }
+}
+
+Annotator Interface Benefits
+Task Assignment
+
+System only shows tasks matching annotator's verified skills
+If project needs "translation" + "transliteration", only assign to annotators who 
+can do both
+
+Dynamic UI
+Annotation interface adapts based on required_annotations
+
+Shows only relevant input fields
+Validates based on project-specific requirements
+
+Quality Control
+Validators see exactly what was requested vs. what was delivered
+Scoring based on admin-defined quality weights
+Specific validation criteria for each annotation type
+
+Example Project Scenarios
+Scenario 1: Simple Translation Project
+javascript
+{
+  data_type: "text",
+
+Data Collection Platform 10
+
+
+
+  required_annotations: ["translation"],
+  annotation_config: {
+    "translation": {
+      required: true,
+      source_language: "en",
+      target_language: "es"
+    }
+  }
+}
+
+Scenario 2: Comprehensive Text Analysis
+javascript
+{
+  data_type: "text", 
+  required_annotations: ["translation", "sentiment_analysis", "entity_extraction"],
+  annotation_config: {
+    "translation": { required: true, quality_weight: 50 },
+    "sentiment_analysis": { required: true, quality_weight: 25 },
+    "entity_extraction": { required: true, quality_weight: 25 }
+  }
+}
+
+Scenario 3: Audio Processing
+javascript
+{
+  data_type: "audio",
+  required_annotations: ["speech_transcription", "speaker_identification"],
+  annotation_config: {
+    "speech_transcription": { required: true, quality_weight: 80 },
+    "speaker_identification": { required: true, quality_weight: 20 }
+  }
+}
+
+Implementation Benefits
+1. Maximum Flexibility: Admins get exactly what they need
+2. Better Resource Utilization: No wasted effort on unused annotations
+3. Precise Matching: Annotators matched to specific skill requirements
+4. Custom Validation: Quality control tailored to specific needs
+5. Scalable: Easy to add new annotation types without schema changes
+
+Data Collection Platform 11
+
+
+
+This approach transforms your platform from a rigid system to a truly configurable 
+annotation service where admins have complete control over what work gets 
+done.
+Retry
+Claude does not have the ability to run the code it generates yet.
+P
+
+Complete Database Tables Documentation
+1. Users Table
+Purpose: Store all user accounts including admins, annotators, and validators
+
+Field Type Required Description
+Auto-generated unique
+
+_id ObjectId Yes identifier for each user
+User's first name, trimmed of
+
+fname String Yes whitespace
+User's last name, trimmed of
+
+lname String Yes whitespace
+Unique username, stored in
+
+username String Yes lowercase
+Unique email address, stored
+
+email String Yes in lowercase
+Securely hashed password
+
+password_hash String Yes using bcrypt
+User roles: ["admin",
+
+role Array[String] Yes "annotator", "validator"]
+Optional user description,
+
+bio String No max 500 characters
+URL or file path to profile
+
+profile_photo String No image
+skills Object No Contains languages[],
+
+domains[], specializations[]
+
+Data Collection Platform 12
+
+
+
+Field Type Required Description
+arrays
+
+qualification_level String No User expertise: "beginner",
+"intermediate", "expert"
+
+verified_languages Array[String] No Languages user is certified to
+work with
+
+preferred_data_types Array[String] No Preferred work types: ["text",
+"audio", "image", "video"]
+
+annotation_capabilities Array[String] No Specific annotation types
+user can perform
+
+timezone String No User's timezone (default:
+"UTC")
+
+availability_hours Object No Contains start_time, end_time,
+and working days
+
+is_active Boolean Yes Account status flag (default:
+true)
+
+is_verified Boolean Yes Email/identity verification
+status (default: false)
+
+verification_documents Array[ObjectId] No References to uploaded
+verification files
+
+created_at DateTime Yes Account creation timestamp
+
+last_login DateTime No Last successful login
+timestamp
+
+last_updated DateTime Yes Last profile update timestamp
+
+Indexes:
+Unique: email, username
+Compound: role + is_active
+Single: skills.languages, preferred_data_types
+
+2. Stats Table
+Purpose: Track performance statistics and metrics for each user
+
+Data Collection Platform 13
+
+
+
+Field Type Required Description
+
+_id ObjectId Yes Auto-generated unique
+identifier
+
+user_id ObjectId Yes Reference to users table
+(unique)
+
+total_contributions Number Yes Total tasks completed by
+user
+
+total_validations Number Yes Total validations performed
+by user
+
+accepted_contributions Number Yes Number of accepted
+annotations
+
+rejected_contributions Number Yes Number of rejected
+annotations
+
+overall_accuracy Number Yes Average accuracy score (0-
+100)
+
+average_task_time Number Yes Average minutes spent per
+task
+
+quality_scores Array[Number] No Recent quality scores for
+trending analysis
+
+consistency_rating Number Yes Consistency score across
+tasks (0-100)
+
+reliability_score Number Yes Reliability metric based on
+deadlines (0-100)
+
+streak_days Number Yes Consecutive days of activity
+
+data_type_stats Object Yes Performance breakdown by
+text/audio/image/video
+
+annotation_type_stats Object Yes Performance by
+translation/transcription/etc
+
+monthly_breakdown Map No Statistics organized by month
+("YYYY-MM")
+
+badges_earned Array[String] No Achievement badges
+collected
+
+certifications Array[Object] No Professional certifications
+with dates
+
+Data Collection Platform 14
+
+
+
+Field Type Required Description
+
+last_updated DateTime Yes Last statistics update
+timestamp
+
+Indexes:
+Unique: user_id
+Single: overall_accuracy (desc), total_contributions (desc), last_updated (desc)
+
+3. Projects Table
+Purpose: Define and manage annotation projects with their configurations
+
+Field Type Required Description
+Auto-generated unique
+
+_id ObjectId Yes project identifier
+Project name, trimmed of
+
+name String Yes whitespace
+description String No Detailed project description
+
+Media type: "text" , "audio" ,
+data_type String Yes
+
+"image" , "video"
+
+List of annotation types
+required_annotations Array[String] Yes admin selected
+
+Configuration for each
+annotation_config Map Yes required annotation type
+
+Source language code (for
+source_language String No translation projects)
+
+Target language code (for
+target_language String No translation projects)
+
+Content domain: "general" ,
+domain String Yes "technical" , "medical" ,
+
+"legal" , "academic" ,
+"business"
+
+quality_threshold Number Yes Minimum acceptable quality
+score (0–100, default: 80)
+
+Data Collection Platform 15
+
+
+
+Field Type Required Description
+
+validation_required Boolean Yes Whether tasks need
+validation (default: true)
+
+multiple_annotators Boolean Yes Allow multiple annotators per
+task (default: false)
+
+annotators_per_task Number Yes Number of annotators per
+task (1–5, default: 1)
+
+instructions String Yes General project instructions
+for annotators
+
+annotation_guidelines String No Specific annotation
+guidelines
+
+quality_criteria Object Yes Weights for different quality
+dimensions
+Project status: "draft" ,
+
+status String Yes "active" , "paused" ,
+"completed" , "archived" ,
+"cancelled"
+
+deadline DateTime No Project completion deadline
+Priority: "low" , "medium" ,
+
+priority_level String Yes
+"high" , "urgent"
+
+Reference to user who
+created_by ObjectId Yes created project
+
+Array of user IDs with
+managers Array[ObjectId] No management access
+
+Specific users allowed
+allowed_annotators Array[ObjectId] No (empty = all qualified)
+
+Users blocked from this
+blocked_annotators Array[ObjectId] No project
+
+Total number of tasks in
+total_tasks Number Yes project
+completed_tasks Number Yes Number of completed tasks
+
+Number of tasks currently
+tasks_in_progress Number Yes being worked on
+created_at DateTime Yes Project creation timestamp
+
+Data Collection Platform 16
+
+
+
+Field Type Required Description
+
+updated_at DateTime Yes Last project update
+timestamp
+
+completed_at DateTime No Project completion timestamp
+
+Indexes:
+Compound: created_by + created_at (desc)
+Compound: status + priority_level
+Compound: data_type + project_type
+Single: deadline
+
+4. Tasks Table
+Purpose: Individual work items that annotators complete within projects
+
+Field Type Required Description
+Auto-generated unique task
+
+_id ObjectId Yes identifier
+project_id ObjectId Yes Reference to parent project
+
+Sequential number within
+task_number Number Yes project
+
+Reference to batch if tasks
+batch_id ObjectId No were created in groups
+
+Contains content, filename,
+original_data Object Yes file_size, content_type,
+
+metadata
+List of annotations needed
+
+required_annotations Array[String] Yes (copied from project)
+Configuration for annotations
+
+annotation_config Map Yes (copied from project)
+Specific instructions for this
+
+instructions String Yes task
+
+difficulty_level String Yes Difficulty: "easy" , "medium" ,
+"hard"
+
+Data Collection Platform 17
+
+
+
+Field Type Required Description
+"pending" , "assigned" ,
+"in_progress" , "submitted" ,
+
+status String Yes "validating" , "completed" ,
+"rejected" , "disputed" ,
+"expired"
+
+Currently assigned annotator
+assigned_to ObjectId No user ID
+assigned_at DateTime No Task assignment timestamp
+due_date DateTime No Task completion deadline
+time_spent Number Yes Total minutes spent on task
+
+Number of times task was
+submission_count Number Yes submitted
+
+When annotator started
+started_at DateTime No working
+
+Reference to current
+current_annotation_id ObjectId No annotation
+
+References to validation
+validation_results Array[ObjectId] No records
+
+Final processed results for
+final_results Map No each annotation type
+
+Whether task needs
+requires_validation Boolean Yes validation
+validator_assigned ObjectId No Assigned validator user ID
+
+Final combined quality score
+overall_quality_score Number No (0-100)
+
+Individual quality scores for
+annotation_quality_scores Map No each annotation type
+
+History of task assignments
+assignment_history Array[Object] No with timestamps
+created_at DateTime Yes Task creation timestamp
+completed_at DateTime No Task completion timestamp
+last_updated DateTime Yes Last task update timestamp
+
+Data Collection Platform 18
+
+
+
+Indexes:
+Compound: project_id + status
+Compound: assigned_to + status
+Compound: status + due_date
+Compound: task_number + project_id
+Single: batch_id
+
+5. Annotations Table
+Purpose: Store the actual work submitted by annotators for each task
+
+Field Type Required Description
+
+_id ObjectId Yes Auto-generated unique
+annotation identifier
+
+task_id ObjectId Yes Reference to the task
+being annotated
+
+annotator_id ObjectId Yes Reference to user who
+created the annotation
+Dynamic results for each
+
+annotation_results Map Yes required annotation type
+(key-value pairs)
+Annotator's average
+
+overall_confidence_score Number Yes confidence across all
+annotations (0–100)
+Optional general notes
+
+notes String No about the entire task (max
+1000 chars)
+
+total_time_taken Number Yes Total minutes spent on all
+annotations combined
+
+tools_used Array[String] No Tools/software used for
+annotation work
+
+Data Collection Platform 19
+
+
+
+Field Type Required Description
+
+_id ObjectId Yes Auto-generated unique
+annotation identifier
+
+task_id ObjectId Yes Reference to the task being
+annotated
+
+annotator_id ObjectId Yes Reference to user who
+created annotation
+
+annotation_results Map Yes Results for each required
+annotation type
+
+overall_confidence_score Number Yes Annotator's overall
+confidence (0–100)
+
+notes String No Optional general notes from
+annotator (max 1000 chars)
+
+total_time_taken Number Yes Total minutes spent creating
+all annotations
+
+tools_used Array[String] No Tools/software used for
+annotation
+
+version Number Yes Version number for revisions
+(default: 1)
+
+is_final Boolean Yes Whether this is the final
+submission
+
+parent_annotation_id ObjectId No Reference to previous version
+(for revisions)
+
+validated Boolean Yes Whether annotation has been
+validated
+
+validation_scores Map No Scores from validation for
+each annotation type
+
+validation_comments String No Comments from validator
+
+created_at DateTime Yes Annotation creation
+timestamp
+
+submitted_at DateTime Yes Annotation submission
+timestamp
+
+updated_at DateTime Yes Last annotation update
+timestamp
+
+Data Collection Platform 20
+
+
+
+Annotation Data Fields (varies by task type):
+Text: translated_text, transliterated_text, transcribed_text, classification_labels, 
+sentiment_score, entities[]
+Audio: transcription, speaker_labels[], timestamps[], audio_quality_rating, 
+language_detected
+Image: bounding_boxes[], image_labels[], image_caption, ocr_text, 
+image_quality_score
+Video: video_transcription, action_labels[], scene_descriptions[], 
+object_tracking[]
+
+Indexes:
+Compound: task_id + version (desc)
+Compound: annotator_id + submitted_at (desc)
+Compound: validated + validation_score (desc)
+
+6. Validations Table
+Purpose: Store validation results and feedback from validators
+
+Field Type Required Description
+
+_id ObjectId Yes Auto-generated unique
+validation identifier
+
+annotation_id ObjectId Yes Reference to annotation
+being validated
+
+validator_id ObjectId Yes Reference to user performing
+validation
+
+task_id ObjectId Yes Reference to original task
+
+decision String Yes Validation decision: "accept" ,
+"reject" , "request_revision"
+
+overall_score Number Yes Overall quality score (0–100)
+
+annotation_scores Map Yes Individual scores for each
+annotation type
+
+Data Collection Platform 21
+
+
+
+Field Type Required Description
+Breakdown: accuracy,
+
+quality_dimensions Object Yes completeness, consistency,
+formatting scores
+
+comments String No General validation comments
+(max 2000 chars)
+
+annotation_feedback Map No Specific feedback for each
+annotation type
+
+specific_issues Array[Object] No Detailed issues with type,
+description, location, severity
+Specific improvement
+
+suggested_improvements String No suggestions (max 1000
+chars)
+
+time_spent Number Yes Minutes spent on validation
+
+validation_criteria_used Array[String] No Criteria/checklist used for
+validation
+
+validator_confidence Number Yes Validator's confidence in their
+assessment (0–100)
+
+created_at DateTime Yes Validation creation timestamp
+
+updated_at DateTime Yes Last validation update
+timestamp
+
+Specific Issues Object Structure:
+issue_type: "grammar_error", "mistranslation", "missing_content", 
+"formatting_issue", "incorrect_label", "timing_error", "quality_issue"
+description: Text description of the issue
+location: Where the issue occurs (line number, timestamp, coordinates)
+severity: "minor", "major", "critical"
+
+Indexes:
+Single: annotation_id
+Compound: validator_id + created_at (desc)
+Single: task_id
+
+Data Collection Platform 22
+
+
+
+Compound: decision + overall_score (desc)
+
+7. Media Files Table
+Purpose: Manage uploaded files for tasks (audio, image, video files)
+
+Field Type Required Description
+_id ObjectId Yes Auto-generated unique file identifier
+filename String Yes System-generated filename
+original_filename String Yes Original filename from upload
+file_size Number Yes File size in bytes
+
+content_type String Yes MIME type ( image/jpeg , audio/wav ,
+etc.)
+
+file_hash String Yes SHA-256 hash for deduplication
+
+duration Number No Duration in seconds (for
+audio/video)
+
+dimensions Object No Width and height (for images/video)
+sample_rate Number No Audio sample rate (for audio files)
+bitrate Number No Bitrate (for audio/video files)
+frame_rate Number No Frame rate (for video files)
+storage_path String Yes Local or cloud storage path
+cloud_url String No Public URL if stored in cloud
+
+thumbnail_url String No Thumbnail image URL (for
+images/video)
+
+uploaded_by ObjectId Yes Reference to user who uploaded file
+used_in_tasks Array[ObjectId] No Array of task IDs using this file
+
+download_count Number Yes Number of times file was
+downloaded
+
+processing_status String Yes Status: "uploading" , "processing" ,
+"ready" , "error"
+
+is_public Boolean Yes Whether file is publicly accessible
+created_at DateTime Yes File upload timestamp
+
+Data Collection Platform 23
+
+
+
+Field Type Required Description
+last_accessed DateTime Yes Last access timestamp
+
+Indexes:
+Unique: file_hash
+Compound: uploaded_by + created_at (desc)
+Single: content_type
+Single: used_in_tasks
+
+8. Notifications Table
+Purpose: Store system notifications and alerts for users
+
+Field Type Required Description
+Auto-generated unique
+
+_id ObjectId Yes notification identifier
+user_id ObjectId Yes Reference to recipient user
+
+Notification type: "task_assigned" ,
+"task_completed" ,
+"validation_complete" ,
+"task_rejected" ,
+
+type String Yes "revision_requested" ,
+"achievement_unlocked" ,
+"project_deadline" ,
+"system_announcement" ,
+"quality_warning"
+
+title String Yes Notification title (max 100 chars)
+Notification message (max 500
+
+message String Yes chars)
+action_url String No URL for related action
+
+Whether notification has been
+is_read Boolean Yes read
+
+Whether email notification was
+is_email_sent Boolean Yes sent
+
+Data Collection Platform 24
+
+
+
+Field Type Required Description
+
+priority String Yes Priority level: "low" , "normal" ,
+"high"
+
+related_task_id ObjectId No Reference to related task
+related_project_id ObjectId No Reference to related project
+related_annotation_id ObjectId No Reference to related annotation
+created_at DateTime Yes Notification creation timestamp
+
+When notification was marked as
+read_at DateTime No read
+
+When notification should be
+expires_at DateTime No automatically removed
+
+Indexes:
+Compound: user_id + is_read + created_at (desc)
+Compound: type + created_at (desc)
+Single: expires_at
+
+9. Audit Logs Table
+Purpose: Track all system activities and changes for security and debugging
+
+Field Type Required Description
+_id ObjectId Yes Auto-generated unique log identifier
+
+user_id ObjectId Yes Reference to user who performed
+action
+Action type: "user_created" ,
+"user_updated" , "project_created" ,
+
+action String Yes "task_assigned" ,
+"annotation_submitted" ,
+"validation_completed" , etc.
+
+Type of entity affected: "user" ,
+entity_type String Yes "project" , "task" , "annotation" ,
+
+"validation" , "media_file"
+
+entity_id ObjectId Yes ID of the affected entity
+
+Data Collection Platform 25
+
+
+
+Field Type Required Description
+old_values Map No Previous values before change
+new_values Map No New values after change
+ip_address String Yes IP address of user performing action
+user_agent String No Browser user agent string
+session_id String No Session identifier
+
+description String No Additional context about the action
+(max 500 chars)
+
+timestamp DateTime Yes When the action occurred
+
+Indexes:
+Compound: user_id + timestamp (desc)
+Compound: entity_type + entity_id + timestamp (desc)
+Compound: action + timestamp (desc)
+Single: timestamp (desc)
+
+10. Batches Table
+Purpose: Group related tasks together for batch processing and management
+
+Field Type Required Description
+Auto-generated unique
+
+_id ObjectId Yes batch identifier
+project_id ObjectId Yes Reference to parent project
+name String Yes Batch name for identification
+description String No Optional batch description
+
+Creation method:
+batch_type String Yes "file_upload" ,
+
+"manual_creation" ,
+"api_import"
+
+Total number of tasks in
+total_tasks Number Yes batch
+
+Data Collection Platform 26
+
+
+
+Field Type Required Description
+completed_tasks Number Yes Number of completed tasks
+failed_tasks Number Yes Number of failed tasks
+
+Batch status: "processing" ,
+status String Yes "ready" , "in_progress" ,
+
+"completed" , "failed" ,
+"cancelled"
+
+Reference to source file if
+source_file_id ObjectId No created from upload
+
+Log messages from batch
+processing_logs Array[String] No processing
+
+Number of processing
+error_count Number Yes errors
+
+Whether to automatically
+auto_assign Boolean Yes assign tasks
+
+Priority: "low" , "medium" ,
+priority_level String Yes
+
+"high" , "urgent"
+
+Reference to user who
+created_by ObjectId Yes created batch
+
+Completion percentage (0–
+progress_percentage Number Yes 100)
+estimated_completion_time DateTime No Estimated completion time
+created_at DateTime Yes Batch creation timestamp
+
+When batch processing
+started_at DateTime No started
+completed_at DateTime No When batch was completed
+
+Last batch update
+updated_at DateTime Yes timestamp
+
+Indexes:
+Compound: project_id + created_at (desc)
+Compound: status + created_at (desc)
+Compound: created_by + created_at (desc)
+
+Data Collection Platform 27
+
+
+
+11. Sessions Table
+Purpose: Manage user authentication sessions and security
+
+Field Type Required Description
+Auto-generated unique session
+
+_id ObjectId Yes identifier
+user_id ObjectId Yes Reference to authenticated user
+
+Unique session token (JWT or
+session_token String Yes similar)
+
+Token for refreshing expired
+refresh_token String Yes sessions
+ip_address String Yes IP address of user's session
+user_agent String Yes Browser user agent string
+
+Browser, OS, and device type
+device_info Object No information
+is_active Boolean Yes Whether session is currently active
+last_activity DateTime Yes Last user activity timestamp
+created_at DateTime Yes Session creation timestamp
+expires_at DateTime Yes When session expires
+logged_out_at DateTime No Manual logout timestamp
+
+Indexes:
+Unique: session_token
+Compound: user_id + is_active
+Single: expires_at
+Single: last_activity (desc)
+
+12. System Settings Table
+Purpose: Store system-wide configuration settings
+
+Data Collection Platform 28
+
+
+
+Field Type Required Description
+
+_id ObjectId Yes Auto-generated unique setting
+identifier
+Unique setting key identifier (e.g.,
+
+key String Yes "max_upload_size" ,
+"email_notifications" )
+
+Setting value (stored as a JSON
+value String Yes string for flexibility; parse as
+
+needed)
+Data type of the setting: "string" ,
+
+data_type String Yes "number" , "boolean" , "object" ,
+"array"
+
+Category of setting: "general" ,
+category String Yes "quality" , "notification" , "security" ,
+
+"performance"
+
+Human-readable explanation of
+description String Yes what this setting controls
+
+Whether setting is visible to non-
+is_public Boolean Yes admin users
+
+Constraints for validation, e.g. {
+
+validation_rules Object No min_value: 1, max_value: 100,
+allowed_values: ["low","medium","high"],
+regex_pattern: "^[a-zA-Z0-9_]+$" }
+
+updated_by ObjectId Yes Reference to user who last updated
+this setting
+
+created_at DateTime Yes Timestamp when the setting was
+created
+
+updated_at DateTime Yes Timestamp when the setting was
+last updated
+
+Data Collection Platform 29

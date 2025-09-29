@@ -1,0 +1,393 @@
+{
+  "projects": [
+    {
+      "id": "c727d472-7518-48d2-8100-dd2285acb78b",
+      "project_id": "proj_20250911_022613_fc467e0d",
+      "title": "t1",
+      "description": "t1",
+      "data_types": [
+        "text"
+      ],
+      "guidelines": "t1",
+      "requirements": "t1",
+      "quality_threshold": 0.8,
+      "deadline": "2025-09-24 00:00:00+00:00",
+      "languages": [
+        "en"
+      ],
+      "status": "active",
+      "created_by": "68bdc87f7c02274b8879f8d8",
+      "created_at": "2025-09-11 02:26:13.299527",
+      "updated_at": "2025-09-11 02:26:13.299527",
+      "total_tasks": 0,
+      "completed_tasks": 0,
+      "active_annotators": 0,
+      "progress": 0.0
+    },
+    {
+      "id": "0460d88d-e0dc-4ced-80ae-ebeb7d132e78",
+      "project_id": "proj_20250911_025112_cec3d9b9",
+      "title": "t1",
+      "description": "t1",
+      "data_types": [
+        "text"
+      ],
+      "guidelines": "t1",
+      "requirements": "t1",
+      "quality_threshold": 0.8,
+      "deadline": "2025-09-30 00:00:00+00:00",
+      "languages": [
+        "en"
+      ],
+      "status": "active",
+      "created_by": "68bdc87f7c02274b8879f8d8",
+      "created_at": "2025-09-11 02:51:12.920806",
+      "updated_at": "2025-09-11 02:51:12.920806",
+      "total_tasks": 0,
+      "completed_tasks": 0,
+      "active_annotators": 0,
+      "progress": 0.0
+    },
+    {
+      "id": "14fa52a3-7c83-4db1-9872-590f938f5369",
+      "project_id": "proj_20250911_025237_49f3b397",
+      "title": "t1",
+      "description": "t1",
+      "data_types": [
+        "text"
+      ],
+      "guidelines": "t1",
+      "requirements": "t1",
+      "quality_threshold": 0.8,
+      "deadline": "2025-10-01 00:00:00+00:00",
+      "languages": [
+        "en"
+      ],
+      "status": "active",
+      "created_by": "68bdc87f7c02274b8879f8d8",
+      "created_at": "2025-09-11 02:52:37.870002",
+      "updated_at": "2025-09-11 02:52:37.870002",
+      "total_tasks": 0,
+      "completed_tasks": 0,
+      "active_annotators": 0,
+      "progress": 0.0
+    },
+    {
+      "id": "7371d657-b59c-4667-badc-ca9755332f7e",
+      "project_id": "proj_20250911_033625_4389d684",
+      "title": "t1",
+      "description": "t1",
+      "data_types": [
+        "text",
+        "audio"
+      ],
+      "guidelines": "t1",
+      "requirements": "t1",
+      "quality_threshold": 0.8,
+      "deadline": "2025-10-03 00:00:00+00:00",
+      "languages": [
+        "en"
+      ],
+      "status": "active",
+      "created_by": "68bdc87f7c02274b8879f8d8",
+      "created_at": "2025-09-11 03:36:25.384387",
+      "updated_at": "2025-09-11 03:36:25.384387",
+      "total_tasks": 0,
+      "completed_tasks": 0,
+      "active_annotators": 0,
+      "progress": 0.0
+    },
+    {
+      "id": "6572f04c-a3f4-4f55-8414-953c89247616",
+      "project_id": "proj_20250911_033809_51d3843e",
+      "title": "t4",
+      "description": "t4",
+      "data_types": [
+        "text"
+      ],
+      "guidelines": "t4",
+      "requirements": "t4",
+      "quality_threshold": 0.8,
+      "deadline": null,
+      "languages": [
+        "en"
+      ],
+      "status": "active",
+      "created_by": "68bdc87f7c02274b8879f8d8",
+      "created_at": "2025-09-11 03:38:09.522678",
+      "updated_at": "2025-09-11 03:38:09.522678",
+      "total_tasks": 0,
+      "completed_tasks": 0,
+      "active_annotators": 0,
+      "progress": 0.0
+    },
+    {
+      "id": "18ad95e9-aed6-46aa-bb97-5149c5bf7a24",
+      "project_id": "proj_20250911_035042_fd69af66",
+      "title": "t2",
+      "description": "t2",
+      "data_types": [
+        "text",
+        "audio"
+      ],
+      "guidelines": "t2",
+      "requirements": "t2",
+      "quality_threshold": 0.8,
+      "deadline": "2025-10-09 00:00:00+00:00",
+      "languages": [
+        "en"
+      ],
+      "status": "active",
+      "created_by": "68bdc87f7c02274b8879f8d8",
+      "created_at": "2025-09-11 03:50:42.822251",
+      "updated_at": "2025-09-11 03:50:42.822251",
+      "total_tasks": 0,
+      "completed_tasks": 0,
+      "active_annotators": 0,
+      "progress": 0.0
+    }
+  ],
+  "tasks": [
+    {
+      "id": "eb2591c6-5248-48a3-851c-a5b8d1e55c18",
+      "task_id": "task_20250911_022628_485b61e5",
+      "title": "t1",
+      "description": "t1",
+      "task_type": "text_translation",
+      "task_types": [
+        "text_translation"
+      ],
+      "project_id": "c727d472-7518-48d2-8100-dd2285acb78b",
+      "sample_id": "text_20250910205628_h2km",
+      "data_type": "text",
+      "content": "",
+      "file_path": "uploads/documents/file_20250911_022628_51455daf.docx",
+      "file_paths": [
+        "uploads/documents/file_20250911_022628_51455daf.docx"
+      ],
+      "uploaded_files": [
+        {
+          "file_id": "file_20250911_022628_51455daf",
+          "original_name": "ppppp.docx",
+          "filename": "file_20250911_022628_51455daf.docx",
+          "file_path": "uploads/documents/file_20250911_022628_51455daf.docx",
+          "file_type": "document",
+          "file_size": 11621,
+          "project_id": null,
+          "uploaded_by": {},
+          "uploaded_at": "2025-09-11T02:26:28.083607"
+        }
+      ],
+      "priority": "medium",
+      "deadline": null,
+      "assigned_to": null,
+      "instructions": null,
+      "estimated_time": null,
+      "gold_standard": true,
+      "requires_validation": true,
+      "status": "created",
+      "created_by": "68bdc87f7c02274b8879f8d8",
+      "created_at": "2025-09-11 02:26:28.089610",
+      "updated_at": "2025-09-11 02:26:28.089610"
+    },
+    {
+      "id": "a0f7e39e-bc78-4357-a5cb-df34aae059e6",
+      "task_id": "task_20250911_022908_f644ecb9",
+      "title": "t2",
+      "description": "t33",
+      "task_type": "text_translation",
+      "task_types": [
+        "text_transliteration",
+        "text_transcription",
+        "text_entity_extraction"
+      ],
+      "project_id": "c727d472-7518-48d2-8100-dd2285acb78b",
+      "sample_id": "text_20250910205908_wnfq",
+      "data_type": "text",
+      "content": "",
+      "file_path": "uploads/documents/file_20250911_022908_3d0c1686.docx",
+      "file_paths": [
+        "uploads/documents/file_20250911_022908_3d0c1686.docx"
+      ],
+      "uploaded_files": [
+        {
+          "file_id": "file_20250911_022908_3d0c1686",
+          "original_name": "ppppp.docx",
+          "filename": "file_20250911_022908_3d0c1686.docx",
+          "file_path": "uploads/documents/file_20250911_022908_3d0c1686.docx",
+          "file_type": "document",
+          "file_size": 11621,
+          "project_id": null,
+          "uploaded_by": {},
+          "uploaded_at": "2025-09-11T02:29:08.548305"
+        }
+      ],
+      "priority": "urgent",
+      "deadline": null,
+      "assigned_to": null,
+      "instructions": null,
+      "estimated_time": null,
+      "gold_standard": false,
+      "requires_validation": true,
+      "status": "created",
+      "created_by": "68bdc87f7c02274b8879f8d8",
+      "created_at": "2025-09-11 02:29:08.555304",
+      "updated_at": "2025-09-11 02:29:08.555304"
+    },
+    {
+      "id": "9ba04c5c-98ed-469b-aa46-b9aefe57f401",
+      "task_id": "task_20250911_025305_989088d0",
+      "title": "t1",
+      "description": "t1",
+      "task_type": "text_translation",
+      "task_types": [
+        "text_translation"
+      ],
+      "project_id": "14fa52a3-7c83-4db1-9872-590f938f5369",
+      "sample_id": "text_20250910212305_6lak",
+      "data_type": "text",
+      "content": "",
+      "file_path": "uploads/68bdc87f7c02274b8879f8d8/unknown_project/documents/file_20250911_025305_a1972fe7.docx",
+      "file_paths": [
+        "uploads/68bdc87f7c02274b8879f8d8/unknown_project/documents/file_20250911_025305_a1972fe7.docx"
+      ],
+      "uploaded_files": [
+        {
+          "file_id": "file_20250911_025305_a1972fe7",
+          "original_name": "ppppp.docx",
+          "filename": "file_20250911_025305_a1972fe7.docx",
+          "file_path": "uploads/68bdc87f7c02274b8879f8d8/unknown_project/documents/file_20250911_025305_a1972fe7.docx",
+          "file_type": "document",
+          "file_size": 11621,
+          "project_id": null,
+          "uploaded_by": {},
+          "uploaded_at": "2025-09-11T02:53:05.118546"
+        }
+      ],
+      "priority": "medium",
+      "deadline": null,
+      "assigned_to": null,
+      "instructions": null,
+      "estimated_time": null,
+      "gold_standard": false,
+      "requires_validation": true,
+      "status": "created",
+      "created_by": "68bdc87f7c02274b8879f8d8",
+      "created_at": "2025-09-11 02:53:05.127550",
+      "updated_at": "2025-09-11 02:53:05.127550"
+    },
+    {
+      "id": "7ea4efb8-e964-429e-b1af-041aa7521a8a",
+      "task_id": "task_20250911_033648_f64d86d6",
+      "title": "t2",
+      "description": "t2",
+      "task_type": "text_translation",
+      "task_types": [
+        "text_translation"
+      ],
+      "project_id": "7371d657-b59c-4667-badc-ca9755332f7e",
+      "sample_id": "text_20250910220648_q8l9",
+      "data_type": "text",
+      "content": "",
+      "file_path": "uploads/68bdc87f7c02274b8879f8d8/unknown_project/documents/file_20250911_033648_0e8fad00.docx",
+      "file_paths": [
+        "uploads/68bdc87f7c02274b8879f8d8/unknown_project/documents/file_20250911_033648_0e8fad00.docx"
+      ],
+      "uploaded_files": [
+        {
+          "file_id": "file_20250911_033648_0e8fad00",
+          "original_name": "ppppp.docx",
+          "filename": "file_20250911_033648_0e8fad00.docx",
+          "file_path": "uploads/68bdc87f7c02274b8879f8d8/unknown_project/documents/file_20250911_033648_0e8fad00.docx",
+          "file_type": "document",
+          "file_size": 11621,
+          "project_id": null,
+          "uploaded_by": {},
+          "uploaded_at": "2025-09-11T03:36:48.882165"
+        }
+      ],
+      "priority": "medium",
+      "deadline": null,
+      "assigned_to": null,
+      "instructions": null,
+      "estimated_time": null,
+      "gold_standard": true,
+      "requires_validation": true,
+      "status": "created",
+      "created_by": "68bdc87f7c02274b8879f8d8",
+      "created_at": "2025-09-11 03:36:48.891165",
+      "updated_at": "2025-09-11 03:36:48.891165"
+    },
+    {
+      "id": "a40c75e9-3bda-4e90-9d78-19d363161a01",
+      "task_id": "task_20250911_033831_168bcedd",
+      "title": "t5",
+      "description": "t5",
+      "task_type": "text_translation",
+      "task_types": [
+        "text_translation"
+      ],
+      "project_id": "6572f04c-a3f4-4f55-8414-953c89247616",
+      "sample_id": "text_20250910220831_rehn",
+      "data_type": "text",
+      "content": "t5t5t5t",
+      "file_path": "",
+      "file_paths": [],
+      "uploaded_files": [],
+      "priority": "low",
+      "deadline": null,
+      "assigned_to": null,
+      "instructions": null,
+      "estimated_time": null,
+      "gold_standard": false,
+      "requires_validation": true,
+      "status": "created",
+      "created_by": "68bdc87f7c02274b8879f8d8",
+      "created_at": "2025-09-11 03:38:31.171838",
+      "updated_at": "2025-09-11 03:38:31.171838"
+    },
+    {
+      "id": "896ee859-9130-42aa-a1f2-7b3ff32c9ede",
+      "task_id": "task_20250911_035104_6b7fd444",
+      "title": "t6",
+      "description": "t6",
+      "task_type": "text_translation",
+      "task_types": [
+        "text_transliteration"
+      ],
+      "project_id": "18ad95e9-aed6-46aa-bb97-5149c5bf7a24",
+      "sample_id": "text_20250910222104_o13u",
+      "data_type": "text",
+      "content": "",
+      "file_path": "uploads/68bdc87f7c02274b8879f8d8/unknown_project/documents/file_20250911_035104_5097d4f3.docx",
+      "file_paths": [
+        "uploads/68bdc87f7c02274b8879f8d8/unknown_project/documents/file_20250911_035104_5097d4f3.docx"
+      ],
+      "uploaded_files": [
+        {
+          "file_id": "file_20250911_035104_5097d4f3",
+          "original_name": "ppppp.docx",
+          "filename": "file_20250911_035104_5097d4f3.docx",
+          "file_path": "uploads/68bdc87f7c02274b8879f8d8/unknown_project/documents/file_20250911_035104_5097d4f3.docx",
+          "file_type": "document",
+          "file_size": 11621,
+          "project_id": null,
+          "uploaded_by": {},
+          "uploaded_at": "2025-09-11T03:51:04.721289"
+        }
+      ],
+      "priority": "medium",
+      "deadline": null,
+      "assigned_to": null,
+      "instructions": null,
+      "estimated_time": null,
+      "gold_standard": false,
+      "requires_validation": true,
+      "status": "created",
+      "created_by": "68bdc87f7c02274b8879f8d8",
+      "created_at": "2025-09-11 03:51:04.736237",
+      "updated_at": "2025-09-11 03:51:04.736237"
+    }
+  ],
+  "batches": []
+}

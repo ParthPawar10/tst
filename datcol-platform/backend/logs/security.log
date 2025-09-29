@@ -1,0 +1,384 @@
+2025-09-01 16:57:01,209 - INFO - LOGIN ATTEMPT: Username/Email: test_annotator from IP: 127.0.0.1
+2025-09-01 16:57:01,577 - INFO - LOGIN SUCCESS: User test_annotator (ID: 68b5657bb90054a99cab408a) from IP: 127.0.0.1
+2025-09-01 16:57:28,528 - INFO - LOGIN ATTEMPT: Username/Email: test_validator from IP: 127.0.0.1
+2025-09-01 16:57:28,788 - INFO - LOGIN SUCCESS: User test_validator (ID: 68b5657bb90054a99cab408b) from IP: 127.0.0.1
+2025-09-01 16:57:48,889 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-01 16:57:49,151 - INFO - LOGIN SUCCESS: User admin (ID: 68b54e4fea362c529096f43d) from IP: 127.0.0.1
+2025-09-02 15:36:49,086 - INFO - LOGIN ATTEMPT: Username/Email: test_validator from IP: 127.0.0.1
+2025-09-02 15:36:49,482 - INFO - LOGIN SUCCESS: User test_validator (ID: 68b5657bb90054a99cab408b) from IP: 127.0.0.1
+2025-09-02 16:53:01,293 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-02 16:53:01,695 - INFO - LOGIN SUCCESS: User admin (ID: 68b54e4fea362c529096f43d) from IP: 127.0.0.1
+2025-09-02 16:53:40,924 - INFO - LOGIN ATTEMPT: Username/Email:  annotator@datcol.com from IP: 127.0.0.1
+2025-09-02 16:53:40,928 - WARNING - LOGIN FAILED: Invalid credentials for  annotator@datcol.com from IP: 127.0.0.1
+2025-09-02 16:53:50,503 - INFO - LOGIN ATTEMPT: Username/Email:  annotator@datcol.com from IP: 127.0.0.1
+2025-09-02 16:53:50,516 - WARNING - LOGIN FAILED: Invalid credentials for  annotator@datcol.com from IP: 127.0.0.1
+2025-09-02 16:54:04,053 - INFO - LOGIN ATTEMPT: Username/Email: validator@datcol.com from IP: 127.0.0.1
+2025-09-02 16:54:04,054 - WARNING - LOGIN FAILED: Invalid credentials for validator@datcol.com from IP: 127.0.0.1
+2025-09-02 16:54:16,376 - INFO - LOGIN ATTEMPT: Username/Email: validator@datcol.com from IP: 127.0.0.1
+2025-09-02 16:54:16,379 - WARNING - LOGIN FAILED: Invalid credentials for validator@datcol.com from IP: 127.0.0.1
+2025-09-02 16:54:48,879 - INFO - LOGIN ATTEMPT: Username/Email: annotator@datcol.com from IP: 127.0.0.1
+2025-09-02 16:54:48,894 - WARNING - LOGIN FAILED: Invalid credentials for annotator@datcol.com from IP: 127.0.0.1
+2025-09-02 16:57:16,062 - INFO - LOGIN ATTEMPT: Username/Email: test_annotator from IP: 127.0.0.1
+2025-09-02 16:57:16,350 - WARNING - LOGIN FAILED: Invalid credentials for test_annotator from IP: 127.0.0.1
+2025-09-02 16:57:20,968 - INFO - LOGIN ATTEMPT: Username/Email: test_validator from IP: 127.0.0.1
+2025-09-02 16:57:21,323 - WARNING - LOGIN FAILED: Invalid credentials for test_validator from IP: 127.0.0.1
+2025-09-02 16:57:23,386 - INFO - LOGIN ATTEMPT: Username/Email: admin from IP: 127.0.0.1
+2025-09-02 16:57:23,634 - WARNING - LOGIN FAILED: Invalid credentials for admin from IP: 127.0.0.1
+2025-09-02 16:58:03,809 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-02 16:58:04,627 - INFO - LOGIN SUCCESS: User admin (ID: 68b54e4fea362c529096f43d) from IP: 127.0.0.1
+2025-09-02 17:03:22,042 - INFO - LOGIN ATTEMPT: Username/Email: validator@datcol.com from IP: 127.0.0.1
+2025-09-02 17:03:22,061 - WARNING - LOGIN FAILED: Invalid credentials for validator@datcol.com from IP: 127.0.0.1
+2025-09-02 17:03:30,350 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-02 17:03:30,625 - WARNING - LOGIN FAILED: Invalid credentials for admin@datcol.com from IP: 127.0.0.1
+2025-09-02 17:03:31,964 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-02 17:03:32,329 - WARNING - LOGIN FAILED: Invalid credentials for admin@datcol.com from IP: 127.0.0.1
+2025-09-02 17:03:33,254 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-02 17:03:33,589 - WARNING - LOGIN FAILED: Invalid credentials for admin@datcol.com from IP: 127.0.0.1
+2025-09-02 17:03:43,233 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-02 17:03:43,481 - WARNING - LOGIN FAILED: Invalid credentials for admin@datcol.com from IP: 127.0.0.1
+2025-09-02 17:03:55,922 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-02 17:03:56,194 - WARNING - LOGIN FAILED: Invalid credentials for admin@datcol.com from IP: 127.0.0.1
+2025-09-02 17:04:11,324 - INFO - LOGIN ATTEMPT: Username/Email: validator@datcol.com from IP: 127.0.0.1
+2025-09-02 17:04:11,341 - WARNING - LOGIN FAILED: Invalid credentials for validator@datcol.com from IP: 127.0.0.1
+2025-09-02 17:04:38,573 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-02 17:04:38,827 - WARNING - LOGIN FAILED: Invalid credentials for admin@datcol.com from IP: 127.0.0.1
+2025-09-02 17:04:50,859 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-02 17:04:51,125 - INFO - LOGIN SUCCESS: User admin (ID: 68b54e4fea362c529096f43d) from IP: 127.0.0.1
+2025-09-02 17:05:16,831 - INFO - LOGIN ATTEMPT: Username/Email: annotator@datcol.com from IP: 127.0.0.1
+2025-09-02 17:05:16,841 - WARNING - LOGIN FAILED: Invalid credentials for annotator@datcol.com from IP: 127.0.0.1
+2025-09-02 17:05:25,128 - INFO - LOGIN ATTEMPT: Username/Email: annotator@datcol.com from IP: 127.0.0.1
+2025-09-02 17:05:25,131 - WARNING - LOGIN FAILED: Invalid credentials for annotator@datcol.com from IP: 127.0.0.1
+2025-09-02 17:05:44,275 - INFO - LOGIN ATTEMPT: Username/Email: test_annotator from IP: 127.0.0.1
+2025-09-02 17:05:44,610 - INFO - LOGIN SUCCESS: User test_annotator (ID: 68b5657bb90054a99cab408a) from IP: 127.0.0.1
+2025-09-02 17:05:46,675 - INFO - LOGIN ATTEMPT: Username/Email: test_validator from IP: 127.0.0.1
+2025-09-02 17:05:46,915 - INFO - LOGIN SUCCESS: User test_validator (ID: 68b5657bb90054a99cab408b) from IP: 127.0.0.1
+2025-09-02 17:05:48,964 - INFO - LOGIN ATTEMPT: Username/Email: admin from IP: 127.0.0.1
+2025-09-02 17:05:49,205 - INFO - LOGIN SUCCESS: User admin (ID: 68b54e4fea362c529096f43d) from IP: 127.0.0.1
+2025-09-02 17:06:37,421 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-02 17:06:37,784 - INFO - LOGIN SUCCESS: User admin (ID: 68b54e4fea362c529096f43d) from IP: 127.0.0.1
+2025-09-02 17:07:43,695 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-02 17:07:43,970 - INFO - LOGIN SUCCESS: User admin (ID: 68b54e4fea362c529096f43d) from IP: 127.0.0.1
+2025-09-02 17:07:53,656 - INFO - LOGIN ATTEMPT: Username/Email: annotator@datcol.com from IP: 127.0.0.1
+2025-09-02 17:07:53,659 - WARNING - LOGIN FAILED: Invalid credentials for annotator@datcol.com from IP: 127.0.0.1
+2025-09-02 17:08:11,043 - INFO - LOGIN ATTEMPT: Username/Email: est_annotator@datcol.com from IP: 127.0.0.1
+2025-09-02 17:08:11,049 - WARNING - LOGIN FAILED: Invalid credentials for est_annotator@datcol.com from IP: 127.0.0.1
+2025-09-02 17:08:29,027 - INFO - LOGIN ATTEMPT: Username/Email: test_annotator@datcol.com from IP: 127.0.0.1
+2025-09-02 17:08:29,032 - WARNING - LOGIN FAILED: Invalid credentials for test_annotator@datcol.com from IP: 127.0.0.1
+2025-09-02 17:08:54,671 - INFO - LOGIN ATTEMPT: Username/Email: annotator@test.com from IP: 127.0.0.1
+2025-09-02 17:08:55,032 - INFO - LOGIN SUCCESS: User test_annotator (ID: 68b5657bb90054a99cab408a) from IP: 127.0.0.1
+2025-09-02 17:11:41,276 - INFO - LOGIN ATTEMPT: Username/Email: admin from IP: 127.0.0.1
+2025-09-02 17:11:41,542 - INFO - LOGIN SUCCESS: User admin (ID: 68b54e4fea362c529096f43d) from IP: 127.0.0.1
+2025-09-02 17:46:03,128 - INFO - LOGIN ATTEMPT: Username/Email: annotator@test.com from IP: 127.0.0.1
+2025-09-02 17:46:04,427 - INFO - LOGIN SUCCESS: User test_annotator (ID: 68b5657bb90054a99cab408a) from IP: 127.0.0.1
+2025-09-02 17:46:22,059 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-02 17:46:22,586 - WARNING - LOGIN FAILED: Invalid credentials for admin@datcol.com from IP: 127.0.0.1
+2025-09-02 17:52:20,120 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-02 17:52:20,448 - INFO - LOGIN SUCCESS: User admin (ID: 68b54e4fea362c529096f43d) from IP: 127.0.0.1
+2025-09-02 17:52:50,360 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-02 17:52:50,704 - INFO - LOGIN SUCCESS: User admin (ID: 68b54e4fea362c529096f43d) from IP: 127.0.0.1
+2025-09-02 17:54:22,542 - INFO - LOGIN ATTEMPT: Username/Email: annotator@test.com from IP: 127.0.0.1
+2025-09-02 17:54:22,900 - INFO - LOGIN SUCCESS: User test_annotator (ID: 68b5657bb90054a99cab408a) from IP: 127.0.0.1
+2025-09-02 17:55:12,881 - INFO - LOGIN ATTEMPT: Username/Email: validator@test.com from IP: 127.0.0.1
+2025-09-02 17:55:13,272 - INFO - LOGIN SUCCESS: User test_validator (ID: 68b5657bb90054a99cab408b) from IP: 127.0.0.1
+2025-09-07 23:26:02,612 - INFO - LOGIN ATTEMPT: Username/Email: userone from IP: 127.0.0.1
+2025-09-07 23:26:02,615 - WARNING - LOGIN FAILED: Invalid credentials for userone from IP: 127.0.0.1
+2025-09-07 23:26:17,251 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-07 23:26:17,252 - WARNING - LOGIN FAILED: Invalid credentials for admin@datcol.com from IP: 127.0.0.1
+2025-09-07 23:31:41,583 - INFO - LOGIN ATTEMPT: Username/Email: userone from IP: 127.0.0.1
+2025-09-07 23:31:41,586 - WARNING - LOGIN FAILED: Invalid credentials for userone from IP: 127.0.0.1
+2025-09-07 23:31:51,649 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-07 23:31:51,851 - INFO - LOGIN SUCCESS: User admin (ID: 68bdc87f7c02274b8879f8d8) from IP: 127.0.0.1
+2025-09-10 23:26:39,402 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-10 23:26:39,784 - INFO - LOGIN SUCCESS: User admin (ID: 68bdc87f7c02274b8879f8d8) from IP: 127.0.0.1
+2025-09-10 23:31:05,210 - INFO - LOGIN ATTEMPT: Username/Email: validator@datcol.com from IP: 127.0.0.1
+2025-09-10 23:31:05,409 - INFO - LOGIN SUCCESS: User validator (ID: 68bdc87f7c02274b8879f8d9) from IP: 127.0.0.1
+2025-09-10 23:31:32,181 - INFO - LOGIN ATTEMPT: Username/Email: annotator@datcol.com from IP: 127.0.0.1
+2025-09-10 23:31:32,391 - INFO - LOGIN SUCCESS: User annotator (ID: 68bdc87f7c02274b8879f8da) from IP: 127.0.0.1
+2025-09-10 23:31:59,490 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-10 23:31:59,673 - INFO - LOGIN SUCCESS: User admin (ID: 68bdc87f7c02274b8879f8d8) from IP: 127.0.0.1
+2025-09-10 23:41:16,407 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-10 23:41:16,623 - INFO - LOGIN SUCCESS: User admin (ID: 68bdc87f7c02274b8879f8d8) from IP: 127.0.0.1
+2025-09-10 23:43:02,556 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-10 23:43:02,750 - INFO - LOGIN SUCCESS: User admin (ID: 68bdc87f7c02274b8879f8d8) from IP: 127.0.0.1
+2025-09-10 23:46:28,095 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-10 23:46:28,304 - INFO - LOGIN SUCCESS: User admin (ID: 68bdc87f7c02274b8879f8d8) from IP: 127.0.0.1
+2025-09-10 23:54:54,725 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-10 23:54:54,940 - INFO - LOGIN SUCCESS: User admin (ID: 68bdc87f7c02274b8879f8d8) from IP: 127.0.0.1
+2025-09-11 00:28:05,862 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-11 00:28:06,082 - INFO - LOGIN SUCCESS: User admin (ID: 68bdc87f7c02274b8879f8d8) from IP: 127.0.0.1
+2025-09-11 00:33:37,059 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-11 00:33:37,249 - INFO - LOGIN SUCCESS: User admin (ID: 68bdc87f7c02274b8879f8d8) from IP: 127.0.0.1
+2025-09-11 00:41:56,940 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-11 00:41:57,123 - INFO - LOGIN SUCCESS: User admin (ID: 68bdc87f7c02274b8879f8d8) from IP: 127.0.0.1
+2025-09-11 00:53:02,779 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-11 00:53:02,961 - INFO - LOGIN SUCCESS: User admin (ID: 68bdc87f7c02274b8879f8d8) from IP: 127.0.0.1
+2025-09-11 01:30:57,272 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-11 01:30:57,469 - INFO - LOGIN SUCCESS: User admin (ID: 68bdc87f7c02274b8879f8d8) from IP: 127.0.0.1
+2025-09-11 02:19:12,280 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-11 02:19:12,496 - INFO - LOGIN SUCCESS: User admin (ID: 68bdc87f7c02274b8879f8d8) from IP: 127.0.0.1
+2025-09-11 02:20:44,020 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-11 02:20:44,203 - INFO - LOGIN SUCCESS: User admin (ID: 68bdc87f7c02274b8879f8d8) from IP: 127.0.0.1
+2025-09-11 02:21:50,567 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-11 02:21:50,750 - INFO - LOGIN SUCCESS: User admin (ID: 68bdc87f7c02274b8879f8d8) from IP: 127.0.0.1
+2025-09-11 02:22:02,349 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-11 02:22:02,542 - INFO - LOGIN SUCCESS: User admin (ID: 68bdc87f7c02274b8879f8d8) from IP: 127.0.0.1
+2025-09-11 02:25:59,227 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-11 02:25:59,428 - INFO - LOGIN SUCCESS: User admin (ID: 68bdc87f7c02274b8879f8d8) from IP: 127.0.0.1
+2025-09-11 02:48:33,910 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-11 02:48:34,115 - INFO - LOGIN SUCCESS: User admin (ID: 68bdc87f7c02274b8879f8d8) from IP: 127.0.0.1
+2025-09-11 02:48:40,804 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-11 02:48:40,998 - INFO - LOGIN SUCCESS: User admin (ID: 68bdc87f7c02274b8879f8d8) from IP: 127.0.0.1
+2025-09-11 02:50:59,516 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-11 02:50:59,701 - INFO - LOGIN SUCCESS: User admin (ID: 68bdc87f7c02274b8879f8d8) from IP: 127.0.0.1
+2025-09-11 02:51:16,476 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-11 02:51:16,667 - INFO - LOGIN SUCCESS: User admin (ID: 68bdc87f7c02274b8879f8d8) from IP: 127.0.0.1
+2025-09-11 03:27:51,502 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-11 03:27:51,707 - INFO - LOGIN SUCCESS: User admin (ID: 68bdc87f7c02274b8879f8d8) from IP: 127.0.0.1
+2025-09-11 03:29:16,740 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-11 03:29:16,921 - INFO - LOGIN SUCCESS: User admin (ID: 68bdc87f7c02274b8879f8d8) from IP: 127.0.0.1
+2025-09-11 03:33:45,601 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-11 03:33:45,804 - INFO - LOGIN SUCCESS: User admin (ID: 68bdc87f7c02274b8879f8d8) from IP: 127.0.0.1
+2025-09-11 03:35:17,071 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-11 03:35:17,254 - INFO - LOGIN SUCCESS: User admin (ID: 68bdc87f7c02274b8879f8d8) from IP: 127.0.0.1
+2025-09-11 03:35:53,047 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-11 03:35:53,229 - INFO - LOGIN SUCCESS: User admin (ID: 68bdc87f7c02274b8879f8d8) from IP: 127.0.0.1
+2025-09-11 03:37:46,440 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-11 03:37:46,622 - INFO - LOGIN SUCCESS: User admin (ID: 68bdc87f7c02274b8879f8d8) from IP: 127.0.0.1
+2025-09-11 03:38:42,846 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-11 03:38:43,051 - INFO - LOGIN SUCCESS: User admin (ID: 68bdc87f7c02274b8879f8d8) from IP: 127.0.0.1
+2025-09-11 03:44:45,403 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-11 03:44:45,620 - INFO - LOGIN SUCCESS: User admin (ID: 68bdc87f7c02274b8879f8d8) from IP: 127.0.0.1
+2025-09-11 03:47:25,718 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-11 03:47:25,917 - INFO - LOGIN SUCCESS: User admin (ID: 68bdc87f7c02274b8879f8d8) from IP: 127.0.0.1
+2025-09-11 03:49:53,963 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-11 03:49:54,162 - INFO - LOGIN SUCCESS: User admin (ID: 68bdc87f7c02274b8879f8d8) from IP: 127.0.0.1
+2025-09-11 03:51:25,719 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-11 03:51:25,913 - INFO - LOGIN SUCCESS: User admin (ID: 68bdc87f7c02274b8879f8d8) from IP: 127.0.0.1
+2025-09-11 03:52:27,330 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-11 03:52:27,517 - INFO - LOGIN SUCCESS: User admin (ID: 68bdc87f7c02274b8879f8d8) from IP: 127.0.0.1
+2025-09-11 04:08:46,872 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-11 04:08:47,076 - INFO - LOGIN SUCCESS: User admin (ID: 68c1fde6bfcca3c8f3c3f92a) from IP: 127.0.0.1
+2025-09-11 04:09:02,260 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-11 04:09:02,451 - INFO - LOGIN SUCCESS: User admin (ID: 68c1fde6bfcca3c8f3c3f92a) from IP: 127.0.0.1
+2025-09-11 04:11:11,777 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-11 04:11:11,979 - INFO - LOGIN SUCCESS: User admin (ID: 68c1fde6bfcca3c8f3c3f92a) from IP: 127.0.0.1
+2025-09-11 04:23:22,227 - INFO - LOGIN ATTEMPT: Username/Email: admin from IP: 127.0.0.1
+2025-09-11 04:23:22,431 - INFO - LOGIN SUCCESS: User admin (ID: 68c1fde6bfcca3c8f3c3f92a) from IP: 127.0.0.1
+2025-09-11 04:27:54,779 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-11 04:27:54,960 - INFO - LOGIN SUCCESS: User admin (ID: 68c1fde6bfcca3c8f3c3f92a) from IP: 127.0.0.1
+2025-09-11 04:27:57,539 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-11 04:27:57,731 - INFO - LOGIN SUCCESS: User admin (ID: 68c1fde6bfcca3c8f3c3f92a) from IP: 127.0.0.1
+2025-09-11 04:31:43,862 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-11 04:31:44,064 - INFO - LOGIN SUCCESS: User admin (ID: 68c1fde6bfcca3c8f3c3f92a) from IP: 127.0.0.1
+2025-09-11 04:32:17,189 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-11 04:32:17,396 - INFO - LOGIN SUCCESS: User admin (ID: 68c1fde6bfcca3c8f3c3f92a) from IP: 127.0.0.1
+2025-09-11 04:37:45,806 - INFO - LOGIN ATTEMPT: Username/Email: admin from IP: 127.0.0.1
+2025-09-11 04:37:46,010 - INFO - LOGIN SUCCESS: User admin (ID: 68c1fde6bfcca3c8f3c3f92a) from IP: 127.0.0.1
+2025-09-11 04:38:16,720 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-11 04:38:16,930 - INFO - LOGIN SUCCESS: User admin (ID: 68c1fde6bfcca3c8f3c3f92a) from IP: 127.0.0.1
+2025-09-11 04:39:53,650 - INFO - LOGIN ATTEMPT: Username/Email: admin from IP: 127.0.0.1
+2025-09-11 04:39:53,853 - INFO - LOGIN SUCCESS: User admin (ID: 68c1fde6bfcca3c8f3c3f92a) from IP: 127.0.0.1
+2025-09-11 04:40:10,242 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-11 04:40:10,427 - INFO - LOGIN SUCCESS: User admin (ID: 68c1fde6bfcca3c8f3c3f92a) from IP: 127.0.0.1
+2025-09-11 04:48:03,136 - INFO - LOGIN ATTEMPT: Username/Email: admin from IP: 127.0.0.1
+2025-09-11 04:48:03,338 - INFO - LOGIN SUCCESS: User admin (ID: 68c1fde6bfcca3c8f3c3f92a) from IP: 127.0.0.1
+2025-09-11 04:49:05,810 - INFO - LOGIN ATTEMPT: Username/Email: admin from IP: 127.0.0.1
+2025-09-11 04:49:06,014 - INFO - LOGIN SUCCESS: User admin (ID: 68c1fde6bfcca3c8f3c3f92a) from IP: 127.0.0.1
+2025-09-11 04:52:26,371 - INFO - LOGIN ATTEMPT: Username/Email: admin from IP: 127.0.0.1
+2025-09-11 04:52:26,579 - INFO - LOGIN SUCCESS: User admin (ID: 68c1fde6bfcca3c8f3c3f92a) from IP: 127.0.0.1
+2025-09-11 04:55:23,804 - INFO - LOGIN ATTEMPT: Username/Email: admin from IP: 127.0.0.1
+2025-09-11 04:55:24,007 - INFO - LOGIN SUCCESS: User admin (ID: 68c1fde6bfcca3c8f3c3f92a) from IP: 127.0.0.1
+2025-09-11 04:59:15,513 - INFO - LOGIN ATTEMPT: Username/Email: admin from IP: 127.0.0.1
+2025-09-11 04:59:15,717 - INFO - LOGIN SUCCESS: User admin (ID: 68c1fde6bfcca3c8f3c3f92a) from IP: 127.0.0.1
+2025-09-11 05:01:01,513 - INFO - LOGIN ATTEMPT: Username/Email: admin from IP: 127.0.0.1
+2025-09-11 05:01:01,716 - INFO - LOGIN SUCCESS: User admin (ID: 68c1fde6bfcca3c8f3c3f92a) from IP: 127.0.0.1
+2025-09-11 05:01:21,383 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-11 05:01:21,571 - INFO - LOGIN SUCCESS: User admin (ID: 68c1fde6bfcca3c8f3c3f92a) from IP: 127.0.0.1
+2025-09-11 05:01:26,418 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-11 05:01:26,603 - INFO - LOGIN SUCCESS: User admin (ID: 68c1fde6bfcca3c8f3c3f92a) from IP: 127.0.0.1
+2025-09-11 05:01:29,619 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-11 05:01:29,806 - INFO - LOGIN SUCCESS: User admin (ID: 68c1fde6bfcca3c8f3c3f92a) from IP: 127.0.0.1
+2025-09-11 05:02:22,112 - INFO - LOGIN ATTEMPT: Username/Email: admin from IP: 127.0.0.1
+2025-09-11 05:02:22,316 - INFO - LOGIN SUCCESS: User admin (ID: 68c1fde6bfcca3c8f3c3f92a) from IP: 127.0.0.1
+2025-09-11 05:02:36,283 - INFO - LOGIN ATTEMPT: Username/Email: admin from IP: 127.0.0.1
+2025-09-11 05:02:36,484 - INFO - LOGIN SUCCESS: User admin (ID: 68c1fde6bfcca3c8f3c3f92a) from IP: 127.0.0.1
+2025-09-11 05:03:04,330 - INFO - LOGIN ATTEMPT: Username/Email: admin from IP: 127.0.0.1
+2025-09-11 05:03:04,533 - INFO - LOGIN SUCCESS: User admin (ID: 68c1fde6bfcca3c8f3c3f92a) from IP: 127.0.0.1
+2025-09-11 05:03:10,329 - INFO - LOGIN ATTEMPT: Username/Email: admin from IP: 127.0.0.1
+2025-09-11 05:03:10,510 - INFO - LOGIN SUCCESS: User admin (ID: 68c1fde6bfcca3c8f3c3f92a) from IP: 127.0.0.1
+2025-09-11 05:03:20,241 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-11 05:03:20,436 - INFO - LOGIN SUCCESS: User admin (ID: 68c1fde6bfcca3c8f3c3f92a) from IP: 127.0.0.1
+2025-09-11 05:03:23,622 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-11 05:03:23,809 - INFO - LOGIN SUCCESS: User admin (ID: 68c1fde6bfcca3c8f3c3f92a) from IP: 127.0.0.1
+2025-09-11 05:07:50,830 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-11 05:07:51,041 - INFO - LOGIN SUCCESS: User admin (ID: 68c1fde6bfcca3c8f3c3f92a) from IP: 127.0.0.1
+2025-09-11 05:09:14,195 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-11 05:09:14,403 - INFO - LOGIN SUCCESS: User admin (ID: 68c1fde6bfcca3c8f3c3f92a) from IP: 127.0.0.1
+2025-09-11 05:12:07,070 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-11 05:12:07,269 - INFO - LOGIN SUCCESS: User admin (ID: 68c1fde6bfcca3c8f3c3f92a) from IP: 127.0.0.1
+2025-09-11 05:19:13,133 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-11 05:19:13,337 - INFO - LOGIN SUCCESS: User admin (ID: 68c1fde6bfcca3c8f3c3f92a) from IP: 127.0.0.1
+2025-09-11 05:24:03,429 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-11 05:24:03,627 - INFO - LOGIN SUCCESS: User admin (ID: 68c1fde6bfcca3c8f3c3f92a) from IP: 127.0.0.1
+2025-09-11 05:28:29,961 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-11 05:28:30,142 - INFO - LOGIN SUCCESS: User admin (ID: 68c1fde6bfcca3c8f3c3f92a) from IP: 127.0.0.1
+2025-09-11 05:31:32,732 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-11 05:31:32,931 - INFO - LOGIN SUCCESS: User admin (ID: 68c1fde6bfcca3c8f3c3f92a) from IP: 127.0.0.1
+2025-09-11 05:34:51,576 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-11 05:34:51,789 - INFO - LOGIN SUCCESS: User admin (ID: 68c1fde6bfcca3c8f3c3f92a) from IP: 127.0.0.1
+2025-09-11 05:42:52,819 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-11 05:42:53,026 - INFO - LOGIN SUCCESS: User admin (ID: 68c1fde6bfcca3c8f3c3f92a) from IP: 127.0.0.1
+2025-09-11 05:58:40,882 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-11 05:58:41,095 - INFO - LOGIN SUCCESS: User admin (ID: 68c1fde6bfcca3c8f3c3f92a) from IP: 127.0.0.1
+2025-09-11 06:03:14,016 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-11 06:03:14,225 - INFO - LOGIN SUCCESS: User admin (ID: 68c1fde6bfcca3c8f3c3f92a) from IP: 127.0.0.1
+2025-09-11 06:14:46,776 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-11 06:14:46,993 - INFO - LOGIN SUCCESS: User admin (ID: 68c1fde6bfcca3c8f3c3f92a) from IP: 127.0.0.1
+2025-09-11 06:15:03,227 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-11 06:15:03,417 - INFO - LOGIN SUCCESS: User admin (ID: 68c1fde6bfcca3c8f3c3f92a) from IP: 127.0.0.1
+2025-09-11 06:15:55,501 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-11 06:15:55,685 - INFO - LOGIN SUCCESS: User admin (ID: 68c1fde6bfcca3c8f3c3f92a) from IP: 127.0.0.1
+2025-09-11 06:19:09,699 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-11 06:19:09,909 - INFO - LOGIN SUCCESS: User admin (ID: 68c1fde6bfcca3c8f3c3f92a) from IP: 127.0.0.1
+2025-09-11 06:24:53,765 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-11 06:24:53,978 - INFO - LOGIN SUCCESS: User admin (ID: 68c1fde6bfcca3c8f3c3f92a) from IP: 127.0.0.1
+2025-09-11 06:28:47,397 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-11 06:28:47,597 - INFO - LOGIN SUCCESS: User admin (ID: 68c1fde6bfcca3c8f3c3f92a) from IP: 127.0.0.1
+2025-09-11 06:29:33,902 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-11 06:29:34,087 - INFO - LOGIN SUCCESS: User admin (ID: 68c1fde6bfcca3c8f3c3f92a) from IP: 127.0.0.1
+2025-09-11 06:31:41,891 - INFO - LOGIN ATTEMPT: Username/Email: admin from IP: 127.0.0.1
+2025-09-11 06:31:42,074 - INFO - LOGIN SUCCESS: User admin (ID: 68c1fde6bfcca3c8f3c3f92a) from IP: 127.0.0.1
+2025-09-11 06:32:59,078 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-11 06:32:59,273 - INFO - LOGIN SUCCESS: User admin (ID: 68c1fde6bfcca3c8f3c3f92a) from IP: 127.0.0.1
+2025-09-11 06:33:01,775 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-11 06:33:01,965 - INFO - LOGIN SUCCESS: User admin (ID: 68c1fde6bfcca3c8f3c3f92a) from IP: 127.0.0.1
+2025-09-11 06:36:40,443 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-11 06:36:40,624 - INFO - LOGIN SUCCESS: User admin (ID: 68c1fde6bfcca3c8f3c3f92a) from IP: 127.0.0.1
+2025-09-11 06:40:01,434 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-11 06:40:01,620 - INFO - LOGIN SUCCESS: User admin (ID: 68c1fde6bfcca3c8f3c3f92a) from IP: 127.0.0.1
+2025-09-11 06:41:17,501 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-11 06:41:17,686 - INFO - LOGIN SUCCESS: User admin (ID: 68c1fde6bfcca3c8f3c3f92a) from IP: 127.0.0.1
+2025-09-11 06:44:21,141 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-11 06:44:21,324 - INFO - LOGIN SUCCESS: User admin (ID: 68c1fde6bfcca3c8f3c3f92a) from IP: 127.0.0.1
+2025-09-11 06:48:36,916 - INFO - LOGIN ATTEMPT: Username/Email: admin from IP: 127.0.0.1
+2025-09-11 06:48:37,096 - INFO - LOGIN SUCCESS: User admin (ID: 68c1fde6bfcca3c8f3c3f92a) from IP: 127.0.0.1
+2025-09-11 06:50:03,356 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-11 06:50:03,560 - INFO - LOGIN SUCCESS: User admin (ID: 68c1fde6bfcca3c8f3c3f92a) from IP: 127.0.0.1
+2025-09-11 06:56:06,325 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-11 06:56:06,526 - INFO - LOGIN SUCCESS: User admin (ID: 68c1fde6bfcca3c8f3c3f92a) from IP: 127.0.0.1
+2025-09-11 07:05:17,647 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-11 07:05:17,846 - INFO - LOGIN SUCCESS: User admin (ID: 68c1fde6bfcca3c8f3c3f92a) from IP: 127.0.0.1
+2025-09-11 07:10:43,869 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-11 07:10:44,068 - INFO - LOGIN SUCCESS: User admin (ID: 68c1fde6bfcca3c8f3c3f92a) from IP: 127.0.0.1
+2025-09-11 07:23:06,907 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-11 07:23:07,107 - INFO - LOGIN SUCCESS: User admin (ID: 68c1fde6bfcca3c8f3c3f92a) from IP: 127.0.0.1
+2025-09-11 07:30:08,778 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-11 07:30:08,974 - INFO - LOGIN SUCCESS: User admin (ID: 68c1fde6bfcca3c8f3c3f92a) from IP: 127.0.0.1
+2025-09-11 07:33:46,402 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-11 07:33:46,586 - INFO - LOGIN SUCCESS: User admin (ID: 68c1fde6bfcca3c8f3c3f92a) from IP: 127.0.0.1
+2025-09-11 07:33:59,874 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-11 07:34:00,057 - INFO - LOGIN SUCCESS: User admin (ID: 68c1fde6bfcca3c8f3c3f92a) from IP: 127.0.0.1
+2025-09-11 11:46:12,795 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-11 11:46:13,240 - INFO - LOGIN SUCCESS: User admin (ID: 68c1fde6bfcca3c8f3c3f92a) from IP: 127.0.0.1
+2025-09-11 12:57:18,853 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-11 12:57:19,042 - INFO - LOGIN SUCCESS: User admin (ID: 68c1fde6bfcca3c8f3c3f92a) from IP: 127.0.0.1
+2025-09-11 13:01:34,947 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-11 13:01:35,142 - INFO - LOGIN SUCCESS: User admin (ID: 68c1fde6bfcca3c8f3c3f92a) from IP: 127.0.0.1
+2025-09-11 13:26:58,432 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-11 13:26:58,650 - INFO - LOGIN SUCCESS: User admin (ID: 68c1fde6bfcca3c8f3c3f92a) from IP: 127.0.0.1
+2025-09-11 13:29:59,258 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-11 13:29:59,448 - INFO - LOGIN SUCCESS: User admin (ID: 68c1fde6bfcca3c8f3c3f92a) from IP: 127.0.0.1
+2025-09-11 13:32:19,115 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-11 13:32:19,300 - INFO - LOGIN SUCCESS: User admin (ID: 68c1fde6bfcca3c8f3c3f92a) from IP: 127.0.0.1
+2025-09-11 13:41:21,625 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-11 13:41:21,814 - INFO - LOGIN SUCCESS: User admin (ID: 68c1fde6bfcca3c8f3c3f92a) from IP: 127.0.0.1
+2025-09-11 13:48:29,461 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-11 13:48:29,652 - INFO - LOGIN SUCCESS: User admin (ID: 68c1fde6bfcca3c8f3c3f92a) from IP: 127.0.0.1
+2025-09-11 13:48:47,498 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-11 13:48:47,689 - INFO - LOGIN SUCCESS: User admin (ID: 68c1fde6bfcca3c8f3c3f92a) from IP: 127.0.0.1
+2025-09-11 13:58:48,695 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-11 13:58:48,887 - INFO - LOGIN SUCCESS: User admin (ID: 68c1fde6bfcca3c8f3c3f92a) from IP: 127.0.0.1
+2025-09-11 14:00:23,683 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-11 14:00:23,871 - INFO - LOGIN SUCCESS: User admin (ID: 68c1fde6bfcca3c8f3c3f92a) from IP: 127.0.0.1
+2025-09-11 14:00:32,427 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-11 14:00:32,618 - INFO - LOGIN SUCCESS: User admin (ID: 68c1fde6bfcca3c8f3c3f92a) from IP: 127.0.0.1
+2025-09-11 14:01:19,699 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-11 14:01:19,887 - INFO - LOGIN SUCCESS: User admin (ID: 68c1fde6bfcca3c8f3c3f92a) from IP: 127.0.0.1
+2025-09-11 14:04:40,705 - INFO - LOGIN ATTEMPT: Username/Email: parthpwr10112004@gmail.com from IP: 127.0.0.1
+2025-09-11 14:04:40,707 - WARNING - LOGIN FAILED: Invalid credentials for parthpwr10112004@gmail.com from IP: 127.0.0.1
+2025-09-11 14:04:53,275 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com  from IP: 127.0.0.1
+2025-09-11 14:04:53,279 - WARNING - LOGIN FAILED: Invalid credentials for admin@datcol.com  from IP: 127.0.0.1
+2025-09-11 14:05:16,839 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-11 14:05:17,025 - INFO - LOGIN SUCCESS: User admin (ID: 68c1fde6bfcca3c8f3c3f92a) from IP: 127.0.0.1
+2025-09-11 14:05:31,159 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-11 14:05:31,340 - INFO - LOGIN SUCCESS: User admin (ID: 68c1fde6bfcca3c8f3c3f92a) from IP: 127.0.0.1
+2025-09-11 14:05:34,917 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-11 14:05:35,115 - INFO - LOGIN SUCCESS: User admin (ID: 68c1fde6bfcca3c8f3c3f92a) from IP: 127.0.0.1
+2025-09-11 14:07:01,506 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-11 14:07:01,705 - INFO - LOGIN SUCCESS: User admin (ID: 68c1fde6bfcca3c8f3c3f92a) from IP: 127.0.0.1
+2025-09-11 14:07:38,177 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-11 14:07:38,362 - INFO - LOGIN SUCCESS: User admin (ID: 68c1fde6bfcca3c8f3c3f92a) from IP: 127.0.0.1
+2025-09-11 14:07:44,189 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-11 14:07:44,377 - INFO - LOGIN SUCCESS: User admin (ID: 68c1fde6bfcca3c8f3c3f92a) from IP: 127.0.0.1
+2025-09-11 14:07:47,519 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-11 14:07:47,707 - INFO - LOGIN SUCCESS: User admin (ID: 68c1fde6bfcca3c8f3c3f92a) from IP: 127.0.0.1
+2025-09-11 14:08:58,122 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-11 14:08:58,312 - INFO - LOGIN SUCCESS: User admin (ID: 68c1fde6bfcca3c8f3c3f92a) from IP: 127.0.0.1
+2025-09-11 14:09:15,084 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-11 14:09:15,273 - INFO - LOGIN SUCCESS: User admin (ID: 68c1fde6bfcca3c8f3c3f92a) from IP: 127.0.0.1
+2025-09-11 14:11:22,563 - INFO - LOGIN ATTEMPT: Username/Email: validator@datcol.com from IP: 127.0.0.1
+2025-09-11 14:11:22,565 - WARNING - LOGIN FAILED: Invalid credentials for validator@datcol.com from IP: 127.0.0.1
+2025-09-11 14:11:38,376 - INFO - LOGIN ATTEMPT: Username/Email: validator@datcol.com from IP: 127.0.0.1
+2025-09-11 14:11:38,378 - WARNING - LOGIN FAILED: Invalid credentials for validator@datcol.com from IP: 127.0.0.1
+2025-09-11 14:12:32,401 - INFO - LOGIN ATTEMPT: Username/Email: john.doe@example.com from IP: 127.0.0.1
+2025-09-11 14:12:32,404 - WARNING - LOGIN FAILED: Invalid credentials for john.doe@example.com from IP: 127.0.0.1
+2025-09-11 14:13:36,863 - INFO - LOGIN ATTEMPT: Username/Email: ann1@datcol.com from IP: 127.0.0.1
+2025-09-11 14:13:37,065 - WARNING - LOGIN FAILED: Invalid credentials for ann1@datcol.com from IP: 127.0.0.1
+2025-09-11 14:15:24,591 - INFO - LOGIN ATTEMPT: Username/Email: ann1@datcol.com from IP: 127.0.0.1
+2025-09-11 14:15:24,779 - INFO - LOGIN SUCCESS: User annotator1 (ID: 68c1fde6bfcca3c8f3c3f92b) from IP: 127.0.0.1
+2025-09-11 14:15:51,203 - INFO - LOGIN ATTEMPT: Username/Email: val1@datcol.com from IP: 127.0.0.1
+2025-09-11 14:15:51,386 - INFO - LOGIN SUCCESS: User validator1 (ID: 68c1fde6bfcca3c8f3c3f92d) from IP: 127.0.0.1
+2025-09-11 14:16:21,957 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-11 14:16:22,143 - INFO - LOGIN SUCCESS: User admin (ID: 68c1fde6bfcca3c8f3c3f92a) from IP: 127.0.0.1
+2025-09-11 14:17:48,801 - INFO - LOGIN ATTEMPT: Username/Email: ann1@datcol.com from IP: 127.0.0.1
+2025-09-11 14:17:48,989 - INFO - LOGIN SUCCESS: User annotator1 (ID: 68c1fde6bfcca3c8f3c3f92b) from IP: 127.0.0.1
+2025-09-11 14:20:16,333 - INFO - LOGIN ATTEMPT: Username/Email: val1@datcol.com from IP: 127.0.0.1
+2025-09-11 14:20:16,519 - INFO - LOGIN SUCCESS: User validator1 (ID: 68c1fde6bfcca3c8f3c3f92d) from IP: 127.0.0.1
+2025-09-11 14:20:29,583 - INFO - LOGIN ATTEMPT: Username/Email: ann1@datcol.com from IP: 127.0.0.1
+2025-09-11 14:20:29,778 - INFO - LOGIN SUCCESS: User annotator1 (ID: 68c1fde6bfcca3c8f3c3f92b) from IP: 127.0.0.1
+2025-09-11 14:20:37,907 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-11 14:20:38,094 - INFO - LOGIN SUCCESS: User admin (ID: 68c1fde6bfcca3c8f3c3f92a) from IP: 127.0.0.1
+2025-09-11 14:27:57,254 - INFO - LOGIN ATTEMPT: Username/Email: annotator1 from IP: 127.0.0.1
+2025-09-11 14:27:57,458 - INFO - LOGIN SUCCESS: User annotator1 (ID: 68c1fde6bfcca3c8f3c3f92b) from IP: 127.0.0.1
+2025-09-11 14:28:18,954 - INFO - LOGIN ATTEMPT: Username/Email: annotator1 from IP: 127.0.0.1
+2025-09-11 14:28:19,142 - INFO - LOGIN SUCCESS: User annotator1 (ID: 68c1fde6bfcca3c8f3c3f92b) from IP: 127.0.0.1
+2025-09-11 14:29:32,440 - INFO - LOGIN ATTEMPT: Username/Email: admin from IP: 127.0.0.1
+2025-09-11 14:29:32,625 - INFO - LOGIN SUCCESS: User admin (ID: 68c1fde6bfcca3c8f3c3f92a) from IP: 127.0.0.1
+2025-09-11 14:29:52,174 - INFO - LOGIN ATTEMPT: Username/Email: admin from IP: 127.0.0.1
+2025-09-11 14:29:52,356 - INFO - LOGIN SUCCESS: User admin (ID: 68c1fde6bfcca3c8f3c3f92a) from IP: 127.0.0.1
+2025-09-11 14:30:11,521 - INFO - LOGIN ATTEMPT: Username/Email: admin from IP: 127.0.0.1
+2025-09-11 14:30:11,708 - INFO - LOGIN SUCCESS: User admin (ID: 68c1fde6bfcca3c8f3c3f92a) from IP: 127.0.0.1
+2025-09-11 14:30:46,821 - INFO - LOGIN ATTEMPT: Username/Email: ann1@datcol.com from IP: 127.0.0.1
+2025-09-11 14:30:47,008 - INFO - LOGIN SUCCESS: User annotator1 (ID: 68c1fde6bfcca3c8f3c3f92b) from IP: 127.0.0.1
+2025-09-11 14:30:53,814 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-11 14:30:53,997 - INFO - LOGIN SUCCESS: User admin (ID: 68c1fde6bfcca3c8f3c3f92a) from IP: 127.0.0.1
+2025-09-11 14:32:19,550 - INFO - LOGIN ATTEMPT: Username/Email: ann1@datcol.com from IP: 127.0.0.1
+2025-09-11 14:32:19,747 - INFO - LOGIN SUCCESS: User annotator1 (ID: 68c1fde6bfcca3c8f3c3f92b) from IP: 127.0.0.1
+2025-09-11 14:32:24,211 - INFO - LOGIN ATTEMPT: Username/Email: ann1@datcol.com from IP: 127.0.0.1
+2025-09-11 14:32:24,410 - INFO - LOGIN SUCCESS: User annotator1 (ID: 68c1fde6bfcca3c8f3c3f92b) from IP: 127.0.0.1
+2025-09-11 14:32:37,556 - INFO - LOGIN ATTEMPT: Username/Email: ann1@datcol.com from IP: 127.0.0.1
+2025-09-11 14:32:37,754 - INFO - LOGIN SUCCESS: User annotator1 (ID: 68c1fde6bfcca3c8f3c3f92b) from IP: 127.0.0.1
+2025-09-11 14:32:41,499 - INFO - LOGIN ATTEMPT: Username/Email: val1@datcol.com from IP: 127.0.0.1
+2025-09-11 14:32:41,690 - INFO - LOGIN SUCCESS: User validator1 (ID: 68c1fde6bfcca3c8f3c3f92d) from IP: 127.0.0.1
+2025-09-11 14:32:47,791 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-11 14:32:47,983 - INFO - LOGIN SUCCESS: User admin (ID: 68c1fde6bfcca3c8f3c3f92a) from IP: 127.0.0.1
+2025-09-11 14:32:57,070 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-11 14:32:57,261 - INFO - LOGIN SUCCESS: User admin (ID: 68c1fde6bfcca3c8f3c3f92a) from IP: 127.0.0.1
+2025-09-11 14:33:02,869 - INFO - LOGIN ATTEMPT: Username/Email: ann1@datcol.com from IP: 127.0.0.1
+2025-09-11 14:33:03,055 - INFO - LOGIN SUCCESS: User annotator1 (ID: 68c1fde6bfcca3c8f3c3f92b) from IP: 127.0.0.1
+2025-09-11 14:47:11,381 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-11 14:47:11,580 - INFO - LOGIN SUCCESS: User admin (ID: 68c1fde6bfcca3c8f3c3f92a) from IP: 127.0.0.1
+2025-09-11 14:48:23,097 - INFO - LOGIN ATTEMPT: Username/Email: ann1@datcol.com from IP: 127.0.0.1
+2025-09-11 14:48:23,282 - INFO - LOGIN SUCCESS: User annotator1 (ID: 68c1fde6bfcca3c8f3c3f92b) from IP: 127.0.0.1
+2025-09-11 14:51:58,969 - INFO - LOGIN ATTEMPT: Username/Email: admin@datcol.com from IP: 127.0.0.1
+2025-09-11 14:51:59,167 - INFO - LOGIN SUCCESS: User admin (ID: 68c1fde6bfcca3c8f3c3f92a) from IP: 127.0.0.1
